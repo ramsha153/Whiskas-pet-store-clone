@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Food and Care | WHISKAS® Clone</title>
+    <meta name="description" content="Explore our variety of kitten and cat food and read our helpful tips on cat care and useful advice to understand your cat better.">
+    <meta name="theme-color" content="#780068">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container">
+                <a href="#" id="topbar-purrorpass">Purr or Pass</a>
+                <a href="#about" id="topbar-about">About Us</a>
+                <a href="#" id="topbar-contact">Contact Us</a>
+                <a href="#" id="topbar-faqs">FAQs</a>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="navbar" id="mainNav">
+
+            <a href="#" class="logo" id="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Whiskas_logo.svg"
+                    alt="WHISKAS® Logo" width="130" height="52">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#products" id="nav-food">Our Food</a></li>
+                <li><a href="#lifestage" id="nav-lifestage">Life Stages</a></li>
+                <li><a href="#care" id="nav-care">Cat Care</a></li>
+                <li><a href="#about" id="nav-about">Why WHISKAS</a></li>
+                <li><a href="#testimonials" id="nav-reviews">Reviews</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button class="nav-search-btn" id="searchBtn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <a href="#products" class="buy-now-btn" id="buyNowBtn">Buy Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+        <div class="container">
+
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-paw"></i>
+                    #1 Cat Food Brand
+                </div>
+
+                <h1>
+                    Feed Their<br>
+                    <span>Curiosity</span>
+                </h1>
+
+                <p>
+                    Cats are naturally curious and playful. Give them delicious,
+                    complete nutrition with WHISKAS® — scientifically formulated
+                    for every life stage.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="btn-primary" id="hero-cta-explore">
+                        Explore Products <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#about" class="btn-secondary" id="hero-cta-learn">
+                        Learn More <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-cat.png"
+                    alt="Beautiful cat looking at camera - WHISKAS">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= LIFE STAGE SECTION ================= -->
+    <section class="lifestage" id="lifestage">
+        <div class="container">
+
+            <div class="section-header reveal">
+                <div class="section-tag">
+                    <i class="fa-solid fa-cat"></i> TAILORED NUTRITION
+                </div>
+                <h2>Find Food For Every Life Stage</h2>
+                <p>
+                    Every age has different nutritional needs. Discover the right
+                    WHISKAS® food for your cat's life stage.
+                </p>
+            </div>
+
+            <div class="lifestage-grid">
+
+                <!-- Kitten -->
+                <div class="lifestage-card">
+                    <div class="lifestage-icon">
+                        <i class="fa-solid fa-kitten" aria-hidden="true">🐱</i>
+                    </div>
+                    <h3>Kitten</h3>
+                    <p>Up to 12 months. Nutrition to support growth and development.</p>
+                    <a href="#products" class="lifestage-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Adult 1+ -->
+                <div class="lifestage-card">
+                    <div class="lifestage-icon">
+                        <i class="fa-solid fa-cat" aria-hidden="true">🐈</i>
+                    </div>
+                    <h3>Adult 1+</h3>
+                    <p>1 to 7 years. Complete, balanced meals for active adult cats.</p>
+                    <a href="#products" class="lifestage-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Senior 7+ -->
+                <div class="lifestage-card">
+                    <div class="lifestage-icon">
+                        <i aria-hidden="true">🐾</i>
+                    </div>
+                    <h3>Senior 7+</h3>
+                    <p>7+ years. Tailored recipes for mature cats' changing needs.</p>
+                    <a href="#products" class="lifestage-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Senior 11+ -->
+                <div class="lifestage-card">
+                    <div class="lifestage-icon">
+                        <i aria-hidden="true">💛</i>
+                    </div>
+                    <h3>Senior 11+</h3>
+                    <p>11+ years. Gentle nutrition for aging feline companions.</p>
+                    <a href="#products" class="lifestage-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+    <section class="products" id="products">
+        <div class="container">
+
+            <div class="section-header reveal">
+                <div class="section-tag">
+                    <i class="fa-solid fa-bowl-food"></i> OUR FOOD
+                </div>
+                <h2>Discover Our Range</h2>
+                <p>
+                    From wet to dry, treats to milk — explore our delicious range
+                    of cat food made with quality ingredients.
+                </p>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Wet Food -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">Popular</span>
+                        <img src="images/wet-food.png"
+                            alt="WHISKAS Wet Cat Food">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wet Food</h3>
+                        <p>Deliciously meaty chunks in gravy or jelly your cat will love.</p>
+                        <button class="product-btn" id="product-wet">
+                            View Range <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dry Food -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="images/dry-food.png"
+                            alt="WHISKAS Dry Cat Food">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dry Food</h3>
+                        <p>Crunchy meaty pockets with soft, tasty centres your cat craves.</p>
+                        <button class="product-btn" id="product-dry">
+                            View Range <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cat Treats -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">New</span>
+                        <img src="images/cat-treats.png"
+                            alt="WHISKAS Cat Treats">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cat Treats</h3>
+                        <p>Irresistible snacks perfect for rewarding and bonding.</p>
+                        <button class="product-btn" id="product-treats">
+                            View Range <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cat Milk -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/cat-milk.png"
+                            alt="WHISKAS Cat Milk">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cat Milk</h3>
+                        <p>Specially formulated, lactose-reduced milk cats can enjoy safely.</p>
+                        <button class="product-btn" id="product-milk">
+                            View Range <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= PROMO BANNER ================= -->
+    <section class="promo-banner" id="promo">
+        <div class="container">
+
+            <div class="promo-content reveal-left">
+                <h2>The <span>Best Ever</span> WHISKAS®</h2>
+                <p>
+                    Our recipes have been improved with even more delicious flavours
+                    and higher quality ingredients. Developed with the Waltham Petcare
+                    Science Institute for nutritionally complete meals.
+                </p>
+
+                <div class="promo-features">
+                    <div class="promo-feature">
+                        <i class="fa-solid fa-check-circle"></i>
+                        100% Complete Nutrition
+                    </div>
+                    <div class="promo-feature">
+                        <i class="fa-solid fa-check-circle"></i>
+                        No Artificial Colours
+                    </div>
+                    <div class="promo-feature">
+                        <i class="fa-solid fa-check-circle"></i>
+                        Quality Ingredients
+                    </div>
+                    <div class="promo-feature">
+                        <i class="fa-solid fa-check-circle"></i>
+                        Vet Recommended
+                    </div>
+                </div>
+
+                <a href="#products" class="btn-primary" id="promo-cta">
+                    Shop The Range <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="promo-image reveal-right">
+                <img src="images/product-lineup.png"
+                    alt="WHISKAS Product Lineup">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CARE & HEALTH SECTION ================= -->
+    <section class="care" id="care">
+        <div class="container">
+
+            <div class="section-header reveal">
+                <div class="section-tag">
+                    <i class="fa-solid fa-heart-pulse"></i> CARE & HEALTH
+                </div>
+                <h2>Expert Cat Care Advice</h2>
+                <p>
+                    Learn everything about keeping your feline friend happy and
+                    healthy with our expert guides.
+                </p>
+            </div>
+
+            <div class="care-grid">
+
+                <!-- Feeding Guide -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&w=800"
+                            alt="Cat eating food - feeding guide">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Feeding</div>
+                        <h3>How Much Should I Feed My Cat?</h3>
+                        <p>Understanding portion sizes and feeding schedules for optimal nutrition.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Behaviour -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?q=80&w=800"
+                            alt="Curious cat - understanding behaviour">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Behaviour</div>
+                        <h3>Understanding Your Cat's Body Language</h3>
+                        <p>Decode the signs and signals your cat uses to communicate with you.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Health -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?q=80&w=800"
+                            alt="Healthy cat - health tips">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Health</div>
+                        <h3>Keeping Your Cat Healthy & Happy</h3>
+                        <p>Essential tips on grooming, exercise, and preventive health care.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Socialising -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?q=80&w=800"
+                            alt="Playful cat - socialising">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Socialising & Play</div>
+                        <h3>Fun Games to Play With Your Cat</h3>
+                        <p>Creative play ideas to keep your cat entertained and mentally stimulated.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kitten Care -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?q=80&w=800"
+                            alt="Kitten care guide">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Kitten</div>
+                        <h3>Bringing Your New Kitten Home</h3>
+                        <p>Everything you need to know about preparing for your new kitten's arrival.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Training -->
+                <div class="care-card">
+                    <div class="care-card-image">
+                        <img src="https://images.unsplash.com/photo-1494256997604-768d1f608cac?q=80&w=800"
+                            alt="Cat training tips">
+                    </div>
+                    <div class="care-card-content">
+                        <div class="care-tag">Training</div>
+                        <h3>Training Tips for Cat Owners</h3>
+                        <p>Positive techniques that work — from litter training to leash walking.</p>
+                        <a href="#" class="care-link">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= WHY WHISKAS SECTION ================= -->
+    <section class="why-whiskas" id="about">
+        <div class="container">
+
+            <div class="why-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=900"
+                    alt="Happy healthy cat - Why choose WHISKAS">
+            </div>
+
+            <div class="why-content reveal-right">
+
+                <div class="section-tag">
+                    <i class="fa-solid fa-award"></i> WHY WHISKAS®
+                </div>
+
+                <h2>Helping Cats Live Healthier, Happier Lives</h2>
+
+                <p>
+                    For over 60 years, WHISKAS® has been dedicated to creating
+                    nutritious, delicious food that cats love. Every recipe is
+                    backed by the science of the Waltham Petcare Science Institute.
+                </p>
+
+                <div class="why-features">
+
+                    <div class="why-feature">
+                        <div class="why-feature-icon">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Science-Backed Nutrition</h4>
+                            <p>Developed with Waltham Petcare Science Institute experts.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-feature">
+                        <div class="why-feature-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Complete & Balanced</h4>
+                            <p>Every meal provides 100% of the nutrients your cat needs.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-feature">
+                        <div class="why-feature-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Quality Ingredients</h4>
+                            <p>Made with real meat and fish, no artificial colours or flavours.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-feature">
+                        <div class="why-feature-icon">
+                            <i class="fa-solid fa-shield-cat"></i>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Trusted by Millions</h4>
+                            <p>The world's favourite cat food brand, loved in over 50 countries.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a href="#products" class="btn-outline" id="why-cta">
+                    Explore Our Food <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+
+            <div class="section-header reveal">
+                <div class="section-tag">
+                    <i class="fa-solid fa-star"></i> REVIEWS
+                </div>
+                <h2>What Cat Owners Say</h2>
+                <p>
+                    Thousands of happy cat parents trust WHISKAS® every day.
+                </p>
+            </div>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "My cat absolutely loves WHISKAS wet food. She runs to her bowl
+                        every time she hears the pouch being opened! Her coat has never
+                        looked shinier."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">S</div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span>Cat owner for 5 years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Best nutrition and amazing quality. I've tried other brands but
+                        my two cats always prefer WHISKAS. The variety packs are brilliant
+                        for keeping meals interesting."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">D</div>
+                        <div class="testimonial-info">
+                            <h4>David Chen</h4>
+                            <span>Owner of 2 cats</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <blockquote>
+                        "My kitten became so much healthier and more playful since
+                        switching to WHISKAS kitten food. The vet said he's in perfect
+                        condition. Highly recommend!"
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">E</div>
+                        <div class="testimonial-info">
+                            <h4>Emma Roberts</h4>
+                            <span>New kitten parent</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+
+            <h2>Stay in the Loop</h2>
+            <p>
+                Get the latest tips on cat care, nutrition advice, and exclusive
+                offers delivered straight to your inbox.
+            </p>
+
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email address"
+                    required aria-label="Email address" id="newsletterEmail">
+                <button type="submit" id="newsletterSubmit">
+                    Subscribe <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+
+            <div class="newsletter-success" id="newsletterSuccess"></div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Whiskas_logo.svg"
+                        alt="WHISKAS® Logo" width="120" height="48">
+                    <p>
+                        Premium nutrition for happy, healthy cats.
+                        Part of the Mars, Incorporated family of brands.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook" id="social-facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" id="social-instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" id="social-youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter" id="social-twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Our Food -->
+                <div class="footer-col">
+                    <h4>Our Food</h4>
+                    <a href="#products">Wet Cat Food</a>
+                    <a href="#products">Dry Cat Food</a>
+                    <a href="#products">Cat Treats</a>
+                    <a href="#products">Cat Milk</a>
+                    <a href="#products">All Products</a>
+                </div>
+
+                <!-- Cat Care -->
+                <div class="footer-col">
+                    <h4>Cat Care</h4>
+                    <a href="#care">Feeding Guide</a>
+                    <a href="#care">Cat Behaviour</a>
+                    <a href="#care">Health & Grooming</a>
+                    <a href="#care">Kitten Care</a>
+                    <a href="#care">Training Tips</a>
+                </div>
+
+                <!-- About -->
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <a href="#about">About WHISKAS®</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Where to Buy</a>
+                    <a href="#">Sustainability</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 WHISKAS® Clone Website | Mars, Incorporated. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
